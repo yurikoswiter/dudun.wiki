@@ -12,3 +12,4 @@
 
 `systemctl start nftables` - включение службы
 
+Не забываем про переадресацию пакетов `nano /etc/sysctl.conf`
