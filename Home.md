@@ -10,3 +10,7 @@
 
 На ISP, HQ-RTR, BR-RTR обязательно заходим `nano /etc/sysctl.conf` и раскомменчиваем `net.ipv4.ip_forward=1`, после прописываем `sysctl -p`
 
+
+
+
+https://github.com/ewkerewka/demo2025.wiki.git
