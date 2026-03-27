@@ -9,11 +9,13 @@
 <img width="553" height="386" alt="image" src="https://github.com/user-attachments/assets/611493a8-0ba5-4aec-82fb-2c538d6a4fc7" />
 
      table inet nat {
-          chain POSTROUTING {
-          type nat hook postrouting priority srcnat;
-          oifname "ens192" masquerade
-          }
+     chain POSTROUTING {
+     type nat hook postrouting priority srcnat;
+     oifname "ens192" masquerade
      }
+     }
+
+(Tab где нужно расставить не забываем)
 
 `systemctl enable nftables` - добавление службы в автозапуск
 
