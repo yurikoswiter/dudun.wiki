@@ -8,8 +8,11 @@
 
     nano /etc/default/isc-dhcp-server
 
-и в строчке INTERFACESv4= прописываем интерфейс, КОТОРЫЙ ИДЕТ В СТОРОНУ HQ-CLI!! ().
+и в строчке INTERFACESv4= прописываем интерфейс, КОТОРЫЙ ИДЕТ В СТОРОНУ HQ-CLI!! (в нашем случае ens224:1).
 
+<img width="653" height="327" alt="image" src="https://github.com/user-attachments/assets/d06e1bc8-f571-46d8-ad43-7388252a821e" />
+
+Далее, переходим в nano /etc/dhcp/dhcpd.conf, комментируем все белые строки и прописываем следующее.
 
     subnet 192.168.200.0 netmask 255.255.255.240 {
     range 192.168.200.2 192.168.200.14;
@@ -19,3 +22,28 @@
     default-lease-time 600;
     max-lease-time 7200;
     }
+
+Перезагружаем службу
+
+    systemctl restart isc-dhcp-server
+
+и проверяем статус, в случае если не было ошибки о неудачном запуске DHCP, 
+
+    systemctl status isc-dhcp-server
+
+Видим зеленую строку active (running), служба запущена.
+
+Проверим выдачу ip-адреса на HQ-CLI. Перейдем в терминал, заходим на root с помощью `sudo su`, пишем
+
+    systemctl restart networking
+
+и проверяем ip-адрес
+
+    ip -c a
+
+<img width="722" height="360" alt="image" src="https://github.com/user-attachments/assets/ed52ffab-2ec7-444e-9143-3c06cb722c2c" />
+
+Готово. IP-адрес был выдан автоматически.
+
+МОЖЕТ ВЫДАВАТЬСЯ IP ЕЩЁ И НА HQ-SRV, ПРОВЕРЬТЕ ЧТОБЫ НЕ БЫЛО 2 АДРЕСА, ПЕРЕЗАПУСТИЕ NETWORKING НА HQ-SRV
+
