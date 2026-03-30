@@ -186,7 +186,13 @@
 
 <img width="515" height="197" alt="image" src="https://github.com/user-attachments/assets/dd392472-b8ea-4056-a03a-5b87922fee17" />
 
+Если неправильно написали network то можно удалить с помощью 
 
+    no network <network-address> <wildcard-mask> area <area-id>
+
+Например:
+
+    no network 192.168.10.0/26 area 0
 
 
 
