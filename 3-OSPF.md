@@ -34,6 +34,31 @@
 
 Прописываем следующие команды:
 
+    passive-interface default
+
+
+    network 192.168.100.0/26 area 0
+
+    network 192.168.200.0/28 area 0
+
+    network 10.10.0.0/30 area 0
+
+    area 0 authentication
+
+    exit
+
+    interface tun1
+
+    no ip ospf network broadcast
+
+    no ip ospf passive
+
+    ip ospf authentication
+
+    ip ospf authentication-key password
+
+    exit
+
 
 
 
