@@ -13,4 +13,4 @@
 
 
 
-     https://github.com/ewkerewka/demo2025.wiki.git
+    https://github.com/ewkerewka/demo2025
