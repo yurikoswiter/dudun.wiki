@@ -77,6 +77,37 @@
 
 <img width="755" height="301" alt="image" src="https://github.com/user-attachments/assets/ffed7483-bc55-468a-b7e8-3587285e27dd" />
 
+    au-team.irpo root.au-team.irpo. 
+
+.
+
+    au-team.irpo.
+    1 IN PTR hq-rtr.au-team.irpo.
+    2 IN PTR hq-srv.au-team.irpo.
+
+Далее зайти 
+
+    nano /etc/bind/au-team_rev2.db
+
+<img width="762" height="317" alt="image" src="https://github.com/user-attachments/assets/b59076f4-b5b9-4110-bf04-951405b3a800" />
+
+    au-team.irpo root.au-team.irpo. 
+
+.
+
+    au-team.irpo.
+    1 IN PTR hq-rtr.au-team.irpo.
+    2 IN PTR hq-cli.au-team.irpo.
+
+## Проверка конфигураций
+
+    named-checkconf -z
+
+<img width="411" height="90" alt="image" src="https://github.com/user-attachments/assets/84f2d641-190b-49bc-99d0-50a0a20e817a" />
+
+    systemctl restart bind9
+
+
 
 
 
