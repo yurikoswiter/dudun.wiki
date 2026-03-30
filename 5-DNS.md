@@ -59,5 +59,24 @@
 
     nano /etc/bind/au-team.db
 
+<img width="587" height="409" alt="image" src="https://github.com/user-attachments/assets/54d677a7-e869-4185-a981-8130757a9e09" />
+
+    IN A 192.168.100.2
+    hq-srv IN A 192.168.100.2
+    hq-cli IN A 192.168.200.2
+    hq-rtr IN A 192.168.100.1
+    hq-rtr IN A 192.168.200.1
+    br-rtr IN A 192.168.0.1
+    br-srv IN A 192.168.0.2
+    moodle IN A 172.16.4.1
+    wiki IN A 172.16.5.1
+
+.
+
+    nano /etc/bind/au-team_rev.db
+
+<img width="755" height="301" alt="image" src="https://github.com/user-attachments/assets/ffed7483-bc55-468a-b7e8-3587285e27dd" />
+
+
 
 
