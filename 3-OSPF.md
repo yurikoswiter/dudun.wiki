@@ -17,13 +17,21 @@
     systemctl restart frr
 
 Зайдем в frr, введя команду 
+
     vtysh
+
 Далее, переходим в 
+
     conf t
+
 пропишем 
-    ip forwarding 
+
+    ip forwarding
+
 и затем в 
+
     router ospf
+
 Прописываем следующие команды:
 
 
