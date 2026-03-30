@@ -20,7 +20,7 @@
     allow-query { any; };
 
     listen-on-v6 { none; };
-};
+    };
 
 ## Обозначение зон
 
