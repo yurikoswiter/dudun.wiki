@@ -28,6 +28,8 @@
 
 Удаляем или комментируем имеющиеся зоны и добавляем свои.
 
+<img width="839" height="440" alt="image" src="https://github.com/user-attachments/assets/a473327d-40a1-4042-90f6-115afd1728aa" />
+
     zone "au-team.irpo" {
     type master;
     file "/etc/bind/au-team.db";
