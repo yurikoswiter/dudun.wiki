@@ -28,8 +28,34 @@
 
 Удаляем или комментируем имеющиеся зоны и добавляем свои.
 
+    zone "au-team.irpo" {
+    type master;
+    file "/etc/bind/au-team.db";
+    };
 
+    zone "100.168.192.in-addr.arpa" {
+    type master;
+    file "/etc/bind/au-team_rev.db";
+    };
 
+    zone "200.168.192.in-addr.arpa" {
+    type master;
+    file "/etc/bind/au-team_rev2.db";
+    };
+
+## Настройка зон
+
+Копируем шаблоны для зон из существующего файла
+
+    cp /etc/bind/db.empty /etc/bind/au-team.db
+
+    cp /etc/bind/db.empty /etc/bind/au-team_rev.db
+
+    cp /etc/bind/db.empty /etc/bind/au-team_rev2.db
+
+Перейдём к редактированию конфигов
+
+    nano /etc/bind/au-team.db
 
 
 
