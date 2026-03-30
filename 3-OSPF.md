@@ -92,16 +92,99 @@
 
     systemctl restart frr
 
+## BR-RTR
 
+Аналогично, устанавливаем, при необходимости, frr.
 
+    apt install frr -y
 
+Далее, включаем OSPF, поменяв значение "no" на "yes".
 
+   nano /etc/frr/daemons
 
+<img width="731" height="362" alt="image" src="https://github.com/user-attachments/assets/62d7f9ad-5186-4ccb-80ea-3826446aae52" />
 
+Добавляем frr в автозагрузку.
 
+    systemctl enable frr
 
+Перезагружаем frr.
 
+    systemctl restart frr
 
+Зайдем в frr, введя команду 
+
+    vtysh
+
+Далее, переходим в 
+
+    conf t
+
+пропишем 
+
+    ip forwarding
+
+и затем в 
+
+    router ospf
+
+Прописываем следующие команды:
+
+    passive-interface default
+
+.
+
+    network 192.168.0.0/27 area 0
+
+.
+
+    network 10.10.0.0/30 area 0
+
+.
+
+    area 0 authentication
+
+.
+
+    exit
+
+.
+
+    interface tun1
+
+.
+
+    no ip ospf network broadcast
+
+.
+
+    no ip ospf passive
+
+.
+
+    ip ospf authentication
+
+.
+
+    ip ospf authentication-key password
+
+.
+
+    exit
+
+.
+
+    do write 
+
+ ЭТО САМОЕ ГЛАВНОЕ, ОНА СОХРАНЯЕТ КОНФИГ. БЕЗ НЕЕ БУДЕТ СБРОС ВЫШЕУПОМЯНУТЫХ КОМАНД
+
+Выходим из frr командой `exit` и перезапускаем службу
+
+    systemctl restart frr
+
+Проверка. Пингуем BR-SRV с HQ-SRV. (Заходим на HQ-SRV и пингуем BR-SRV)
+
+<img width="515" height="197" alt="image" src="https://github.com/user-attachments/assets/dd392472-b8ea-4056-a03a-5b87922fee17" />
 
 
 
