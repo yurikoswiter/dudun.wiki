@@ -17,8 +17,10 @@
 
 (Tab где нужно расставить не забываем)
 
-`systemctl enable nftables` - добавление службы в автозапуск
+    systemctl enable nftables
+ - добавление службы в автозапуск
 
-`systemctl start nftables` - включение службы
+    systemctl start nftables
+ - включение службы
 
 Не забываем про переадресацию пакетов `nano /etc/sysctl.conf`
