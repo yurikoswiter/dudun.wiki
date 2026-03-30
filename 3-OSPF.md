@@ -37,6 +37,7 @@
     passive-interface default
 
 
+
     network 192.168.100.0/26 area 0
 
     network 192.168.200.0/28 area 0
