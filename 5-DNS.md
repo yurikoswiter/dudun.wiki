@@ -107,7 +107,27 @@
 
     systemctl restart bind9
 
+## Настройка на ВСЕХ машинах, кроме ISP
+
+Стираем всё и прописываем ip-адрес сервера, на котором настроили DNS, в нашем случае HQ-SRV
+
+    nano /etc/resolv.conf
+
+<img width="737" height="55" alt="image" src="https://github.com/user-attachments/assets/fc1baeb2-e382-4980-a29e-c321ca018eab" />
+
+    systemctl restart networking
+
+## Проверка
+
+Проверку прямой зоны производим путём ввода команды host и полного доменного имени устройства, обратную проверяем с вводом ip-адреса устройства.
+
+Прямая:
+
+<img width="398" height="207" alt="image" src="https://github.com/user-attachments/assets/bac54222-a4e6-4702-acd5-ff494f982669" />
 
 
+Обратная:
+
+<img width="550" height="164" alt="image" src="https://github.com/user-attachments/assets/0277526d-97e8-4fb7-ab8a-288fe7876e56" />
 
 
