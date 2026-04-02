@@ -19,14 +19,13 @@
 
     mkhomedir_helper sshuser
 
-Заходим в visudo и прописываем нашего пользователя.
+Заходим в `visudo` и прописываем нашего пользователя.
 
 <img width="525" height="129" alt="image" src="https://github.com/user-attachments/assets/e8d415a3-6086-4a42-8f5d-4d0a52a7f100" />
 
-## SSH ( HQ-SRV и BR-SRV )
-Создадим файл баннера, допустим "banner_ssh" и напишем текст ( можно написать без =, Authorized Access Only )
+    sshuser ALL=(ALL) NOPASSWD: ALL
 
-nano /etc/banner_ssh
+## SSH ( HQ-SRV и BR-SRV )
 Создадим файл баннера, допустим "banner_ssh" и напишем текст ( можно написать без =, Authorized Access Only )
 
     nano /etc/banner_ssh
@@ -39,6 +38,11 @@ nano /etc/banner_ssh
 
 <img width="653" height="313" alt="image" src="https://github.com/user-attachments/assets/808a7dc3-4b4c-49ec-a784-e3268dd3d5df" />
 
+    Port 2024
+    AllowUsers sshuser
+    Banner /etc/banner_ssh
+    MaxAuthTries 2
+
 После, перезапускаем службу SSH.
 
     systemctl restart ssh
@@ -48,6 +52,8 @@ nano /etc/banner_ssh
 Подключаемся с HQ-RTR указав имя созданного пользователя, ip-адрес HQ-SRV и порт ( 2024 или 3015 ). Далее вводим пароль.
 
 <img width="417" height="142" alt="image" src="https://github.com/user-attachments/assets/5be1e779-88a9-4e97-8686-010e18026a0d" />
+
+    ssh sshuser@192.168.100.2 -p 2024
 
 После ввода пароля должно быть вот так:
 
@@ -62,6 +68,11 @@ nano /etc/banner_ssh
 Создадим пользователя net_admin и зададим ему пароль P@ssw0rd
 
 <img width="266" height="49" alt="image" src="https://github.com/user-attachments/assets/567c3245-3bef-4422-83d2-c67826a952ac" />
+
+    useradd net_admin
+.
+
+    passwd net_admin
 
 Создаём домашнюю папку пользователя ( нужно для ansible )
 
