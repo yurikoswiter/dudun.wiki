@@ -16,6 +16,8 @@
 
 Далее, переходим в nano /etc/dhcp/dhcpd.conf, комментируем все белые строки и прописываем следующее.
 
+<img width="528" height="158" alt="image" src="https://github.com/user-attachments/assets/6a95894e-51df-4a23-99f0-cc44c80d7e49" />
+
     subnet 192.168.200.0 netmask 255.255.255.240 {
     range 192.168.200.2 192.168.200.14;
     option domain-name-servers 192.168.100.2;
