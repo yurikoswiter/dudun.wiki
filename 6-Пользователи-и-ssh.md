@@ -32,6 +32,10 @@
 
 <img width="615" height="124" alt="image" src="https://github.com/user-attachments/assets/49b1046e-5e24-4d7a-832f-13993b625343" />
 
+    ==========================================
+              Authorized Access Only
+    ==========================================
+
 Пропишем выделенные параметры в конфигурационный файл
 
     nano /etc/ssh/sshd_config
