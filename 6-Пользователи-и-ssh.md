@@ -87,4 +87,5 @@
 
 <img width="515" height="53" alt="image" src="https://github.com/user-attachments/assets/f558b30e-db97-4782-bd0e-f2670308028e" />
 
+    net_admin ALL=(ALL) NOPASSWD: ALL
 
