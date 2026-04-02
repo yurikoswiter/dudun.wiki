@@ -113,6 +113,7 @@
 
     nano /etc/resolv.conf
 .
+
     nameserver 192.168.100.2
 
 <img width="737" height="55" alt="image" src="https://github.com/user-attachments/assets/fc1baeb2-e382-4980-a29e-c321ca018eab" />
