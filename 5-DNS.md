@@ -10,7 +10,7 @@
 
 <img width="799" height="427" alt="image" src="https://github.com/user-attachments/assets/dfb623cb-ec73-477d-a1bc-579895ca63c2" />
 
-    forwsrders { 8.8.8.8; };
+    forwarders { 8.8.8.8; };
     listen-on port 53 { any; };
 
 .
