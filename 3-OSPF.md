@@ -92,6 +92,8 @@
 
     systemctl restart frr
 
+<img width="573" height="471" alt="image" src="https://github.com/user-attachments/assets/daa0d7e0-5c80-47e1-a0f2-f0d85e17cd20" />
+
 ## BR-RTR
 
 Аналогично, устанавливаем, при необходимости, frr.
