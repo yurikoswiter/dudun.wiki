@@ -102,7 +102,7 @@
 
 Далее, включаем OSPF, поменяв значение "no" на "yes".
 
-   nano /etc/frr/daemons
+    nano /etc/frr/daemons
 
 <img width="731" height="362" alt="image" src="https://github.com/user-attachments/assets/62d7f9ad-5186-4ccb-80ea-3826446aae52" />
 
