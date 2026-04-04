@@ -2,7 +2,7 @@
 
 Добавим правило для NAT в nftables.conf
 
-`nano /etc/nftables.conf`
+    nano /etc/nftables.conf
 
 Указываем интерфейс, смотрящий в сторону Интернета (ens192)
 
