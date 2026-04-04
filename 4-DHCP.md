@@ -14,7 +14,11 @@
 
 <img width="653" height="327" alt="image" src="https://github.com/user-attachments/assets/d06e1bc8-f571-46d8-ad43-7388252a821e" />
 
-Далее, переходим в nano /etc/dhcp/dhcpd.conf, комментируем все белые строки и прописываем следующее.
+Далее, переходим в
+
+    nano /etc/dhcp/dhcpd.conf
+
+комментируем все белые строки и прописываем следующее.
 
 <img width="528" height="158" alt="image" src="https://github.com/user-attachments/assets/6a95894e-51df-4a23-99f0-cc44c80d7e49" />
 
