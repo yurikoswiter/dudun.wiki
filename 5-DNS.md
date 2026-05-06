@@ -151,7 +151,20 @@
 
 <img width="550" height="164" alt="image" src="https://github.com/user-attachments/assets/0277526d-97e8-4fb7-ab8a-288fe7876e56" />
 
-host 192.168.100.1
+    host 192.168.100.2
+
+.
+
+    host 192.168.100.1
+
+.
+
+    host 192.168.200.2
+
+.
+
+    host 192.168.200.1
+
 
 
 
