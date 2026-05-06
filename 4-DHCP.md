@@ -12,7 +12,8 @@
 
 и в строчке INTERFACESv4= прописываем интерфейс, КОТОРЫЙ ИДЕТ В СТОРОНУ HQ-CLI!! (в нашем случае ens224:1).
 
-<img width="653" height="327" alt="image" src="https://github.com/user-attachments/assets/d06e1bc8-f571-46d8-ad43-7388252a821e" />
+<img width="511" height="319" alt="image" src="https://github.com/user-attachments/assets/50d33bf1-db1c-4555-b41f-fe14d0b0f8e9" />
+
 
 Далее, переходим в
 
