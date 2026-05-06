@@ -128,6 +128,16 @@
 
 <img width="398" height="207" alt="image" src="https://github.com/user-attachments/assets/bac54222-a4e6-4702-acd5-ff494f982669" />
 
+    host hq-rtr.au-team.irpo
+
+    host hq-cli.au-team.irpo
+
+    host hq-srv.au-team.irpo
+
+    host br-rtr.au-team.irpo
+
+    host br-srv.au-team.irpo
+
 
 Обратная:
 
