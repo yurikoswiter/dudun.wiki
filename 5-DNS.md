@@ -51,7 +51,11 @@
 
     cp /etc/bind/db.empty /etc/bind/au-team.db
 
+.
+
     cp /etc/bind/db.empty /etc/bind/au-team_rev.db
+
+.
 
     cp /etc/bind/db.empty /etc/bind/au-team_rev2.db
 
