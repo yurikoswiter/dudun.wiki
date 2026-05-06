@@ -28,7 +28,8 @@
 
 Удаляем или комментируем имеющиеся зоны и добавляем свои.
 
-<img width="839" height="440" alt="image" src="https://github.com/user-attachments/assets/a473327d-40a1-4042-90f6-115afd1728aa" />
+<img width="387" height="349" alt="image" src="https://github.com/user-attachments/assets/c7feb130-99cb-47a1-b7ab-46aeb0ee9f56" />
+
 
     zone "au-team.irpo" {
     type master;
