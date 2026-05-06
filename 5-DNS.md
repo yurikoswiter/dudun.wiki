@@ -66,6 +66,10 @@
 
 <img width="587" height="409" alt="image" src="https://github.com/user-attachments/assets/54d677a7-e869-4185-a981-8130757a9e09" />
 
+    au-team.irpo
+
+.
+
     IN A 192.168.100.2
     hq-srv IN A 192.168.100.2
     hq-cli IN A 192.168.200.2
