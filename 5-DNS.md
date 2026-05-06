@@ -86,7 +86,7 @@
 
 <img width="755" height="301" alt="image" src="https://github.com/user-attachments/assets/ffed7483-bc55-468a-b7e8-3587285e27dd" />
 
-    au-team.irpo root.au-team.irpo. 
+    au-team.irpo
 
 .
 
