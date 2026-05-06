@@ -1,4 +1,4 @@
-ПРОПИСЫВАЕМ ПРАВИЛО НА ISP, HQ-RTR и BR-RTR
+## ПРОПИСЫВАЕМ ПРАВИЛО НА ISP, HQ-RTR и BR-RTR
 
 Добавим правило для NAT в nftables.conf
 
