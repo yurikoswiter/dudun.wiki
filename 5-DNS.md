@@ -110,7 +110,8 @@
 
     named-checkconf -z
 
-<img width="411" height="90" alt="image" src="https://github.com/user-attachments/assets/84f2d641-190b-49bc-99d0-50a0a20e817a" />
+<img width="412" height="120" alt="image" src="https://github.com/user-attachments/assets/a989d2ed-48ba-4624-9719-df33875e35fb" />
+
 
     systemctl restart bind9
 
