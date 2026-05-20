@@ -60,6 +60,10 @@
 
     cp /etc/bind/db.empty /etc/bind/au-team_rev2.db
 
+.
+
+    cp /etc/bind/db.empty /etc/bind/au-team_rev3.db
+
 Перейдём к редактированию конфигов
 
     nano /etc/bind/au-team.db
@@ -105,6 +109,21 @@
 
     1 IN PTR hq-rtr.au-team.irpo.
     2 IN PTR hq-cli.au-team.irpo.
+
+Заходим
+
+    nano /etc/bind/au-team_rev3.db
+
+<img width="533" height="316" alt="image" src="https://github.com/user-attachments/assets/0983ec72-f1c2-44cc-a8c8-325f675cf193" />
+
+    au-team.irpo
+
+.
+
+    1 IN PTR br-rtr.au-team.irpo.
+    2 IN PTR br-srv.au-team.irpo.
+
+
 
 ## Проверка конфигураций
 
