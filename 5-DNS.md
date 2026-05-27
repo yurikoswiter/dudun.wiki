@@ -28,7 +28,8 @@
 
 Удаляем или комментируем имеющиеся зоны и добавляем свои.
 
-<img width="387" height="349" alt="image" src="https://github.com/user-attachments/assets/c7feb130-99cb-47a1-b7ab-46aeb0ee9f56" />
+<img width="598" height="441" alt="image" src="https://github.com/user-attachments/assets/d92105b8-3026-41b4-bd6f-13d6962721a5" />
+
 
 
     zone "au-team.irpo" {
@@ -44,6 +45,11 @@
     zone "200.168.192.in-addr.arpa" {
     type master;
     file "/etc/bind/au-team_rev2.db";
+    };
+
+    zone "0.168.192.in-addr.arpa" {
+    type master;
+    file "/etc/bind/au-team_rev3.db";
     };
 
 ## Настройка зон
