@@ -42,7 +42,7 @@
 
 <img width="653" height="313" alt="image" src="https://github.com/user-attachments/assets/808a7dc3-4b4c-49ec-a784-e3268dd3d5df" />
 
-    Port 2026
+    Port 2011
     AllowUsers sshuser
     Banner /etc/banner_ssh
     MaxAuthTries 2
@@ -57,7 +57,7 @@
 
 <img width="417" height="142" alt="image" src="https://github.com/user-attachments/assets/5be1e779-88a9-4e97-8686-010e18026a0d" />
 
-    ssh sshuser@192.168.100.2 -p 2026
+    ssh sshuser@192.168.100.2 -p 2011
 
 После ввода пароля должно быть вот так:
 
