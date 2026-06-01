@@ -87,8 +87,8 @@
     hq-rtrINA192.168.200.1
     br-rtrINA192.168.0.1
     br-srvINA192.168.0.2
-    dockerINA172.16.4.1
-    webINA172.16.5.1
+    dockerINA172.16.10.1
+    webINA172.16.20.1
 
 .
 
