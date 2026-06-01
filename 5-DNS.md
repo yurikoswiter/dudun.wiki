@@ -80,15 +80,15 @@
 
 .
 
-    IN A 192.168.100.2
-    hq-srv IN A 192.168.100.2
-    hq-cli IN A 192.168.200.2
-    hq-rtr IN A 192.168.100.1
-    hq-rtr IN A 192.168.200.1
-    br-rtr IN A 192.168.0.1
-    br-srv IN A 192.168.0.2
-    moodle IN A 172.16.4.1
-    wiki IN A 172.16.5.1
+    INA192.168.100.2
+    hq-srvINA192.168.100.2
+    hq-cliINA192.168.200.2
+    hq-rtrINA192.168.100.1
+    hq-rtrINA192.168.200.1
+    br-rtrINA192.168.0.1
+    br-srvINA192.168.0.2
+    dockerINA172.16.4.1
+    webINA172.16.5.1
 
 .
 
@@ -100,8 +100,8 @@
 
 .
 
-    1 IN PTR hq-rtr.au-team.irpo.
-    2 IN PTR hq-srv.au-team.irpo.
+    1INPTRhq-rtr.au-team.irpo.
+    2INPTRhq-srv.au-team.irpo.
 
 Далее зайти 
 
@@ -113,8 +113,8 @@
 
 .
 
-    1 IN PTR hq-rtr.au-team.irpo.
-    2 IN PTR hq-cli.au-team.irpo.
+    1INPTRhq-rtr.au-team.irpo.
+    2INPTRhq-cli.au-team.irpo.
 
 Заходим
 
@@ -126,8 +126,8 @@
 
 .
 
-    1 IN PTR br-rtr.au-team.irpo.
-    2 IN PTR br-srv.au-team.irpo.
+    1INPTRbr-rtr.au-team.irpo.
+    2INPTRbr-srv.au-team.irpo.
 
 
 
